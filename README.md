@@ -1,3 +1,3 @@
-# flutter_program
+# flutter_application
 
 A new Flutter project.
